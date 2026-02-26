@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Historial - Mis Ingresos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+
+<h2>Historial Completo</h2>
+
+<h4>Ingresos</h4>
+<table class="table table-bordered">
+<tr><th>Tipo</th><th>Descripción</th><th>Valor</th><th>Fecha</th></tr>
+{% for i in ingresos %}
+<tr>
+  <td>{{ i.tipo }}</td>
+  <td>{{ i.descripcion }}</td>
+  <td>{{ i.valor }}</td>
+  <td>{{ i.fecha }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<h4>Egresos</h4>
+<table class="table table-bordered">
+<tr><th>Detalle</th><th>Total</th><th>Saldo</th><th>Fecha</th></tr>
+{% for e in egresos %}
+<tr>
+  <td>{{ e.detalle }}</td>
+  <td>{{ e.valor_total }}</td>
+  <td>{{ e.saldo }}</td>
+  <td>{{ e.fecha }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<h4>Pagos Realizados</h4>
+<table class="table table-bordered">
+<tr><th>Valor</th><th>Fecha</th></tr>
+{% for p in pagos %}
+<tr>
+  <td>{{ p.valor }}</td>
+  <td>{{ p.fecha }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/index" class="btn btn-primary">Volver</a>
+
+</body>
+</html>

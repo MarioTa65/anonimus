@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ingresos - Mis Ingresos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+
+<h2>Agregar Ingreso</h2>
+
+<form method="POST">
+  <label>Tipo de ingreso</label>
+  <select name="tipo" class="form-control mb-2">
+    <option value="nomina">Nómina</option>
+    <option value="otros">Otros</option>
+  </select>
+
+  <input name="descripcion" class="form-control mb-2"
+         placeholder="Descripción (solo si es otro ingreso)">
+
+  <input name="valor" type="number" step="0.01"
+         class="form-control mb-2" placeholder="Valor" required>
+
+  <button class="btn btn-primary">Guardar Ingreso</button>
+</form>
+
+<hr>
+
+<a href="/egresos" class="btn btn-danger">Egresos</a>
+<a href="/historial" class="btn btn-secondary">Historial</a>
+<a href="/logout" class="btn btn-outline-dark">Salir</a>
+
+</body>
+</html>
